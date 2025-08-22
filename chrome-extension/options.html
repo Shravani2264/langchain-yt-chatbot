@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Starter Options</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin: 0; }
+      main { display: grid; gap: 12px; padding: 16px; max-width: 420px; }
+      label { display: grid; gap: 6px; }
+      .row { display: flex; align-items: center; gap: 10px; }
+      #status { font-size: 12px; opacity: 0.8; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Options</h1>
+      <label>
+        <span>Highlight color</span>
+        <div class="row">
+          <input id="color" type="color" />
+          <span id="status"></span>
+        </div>
+      </label>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
